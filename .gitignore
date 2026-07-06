@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/ELearning.API/bin/Debug/net8.0
+/ELearning.Infrastructure/obj/Release/net8.0
+/ELearning.Infrastructure/obj
+/.vs
+/ELearning.API/obj
+/ELearning.Application/bin/Debug/net8.0
+/ELearning.Application/obj
+/ELearning.Core/bin/Debug/net8.0
+/ELearning.Core/obj
+/ELearning.Infrastructure/bin/Debug/net8.0
